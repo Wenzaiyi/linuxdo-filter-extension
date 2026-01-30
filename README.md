@@ -9,6 +9,19 @@
 - ⚙️ 可自定义筛选关键词
 - 🎨 简洁美观的弹出界面
 
+## 📸 效果展示
+
+<table>
+  <tr>
+    <td align="center"><b>关键词设置</b></td>
+    <td align="center"><b>筛选结果</b></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/settings.png" width="300" alt="关键词设置界面"></td>
+    <td><img src="screenshots/results.png" width="300" alt="筛选结果展示"></td>
+  </tr>
+</table>
+
 ## 📦 安装
 
 ### Chrome / Edge
